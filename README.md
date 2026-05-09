@@ -1,2 +1,2 @@
-# v2_pluto
-voice-first crypto wallet
+# Pluto
+A voice-first crypto wallet
